@@ -12,9 +12,6 @@
 - Deep Learning
 - Agentic AI
 
-## 📂 Featured Projects
-
-_Coming soon..._
 
 ## 📫 Contact Me
 
