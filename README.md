@@ -1,7 +1,9 @@
 # 👋 Hi, I'm Wafa Ashour.
 
 🎯 Aspiring Data Analyst | Learning Python, ML, Deep Learning & Agentic AI
+
 📊 Passionate about turning data into insights
+
 🚀 Building my path into the Data & AI field
 
 ## 🔧 Skills (Learning in progress)
