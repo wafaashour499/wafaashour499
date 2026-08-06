@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Wafa Ashour.
+# 👋 Hi, I'm Alwafa Ashour.
 
 🎯 Aspiring Data Analyst | Learning Python, ML, Deep Learning & Agentic AI
 
